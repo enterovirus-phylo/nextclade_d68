@@ -81,16 +81,16 @@ FEATURES             Location/Qualifiers
                      /gene="VP2"
                      /note="capsid protein"
      CDS             1684..2388
-                     /gene="VP3"
+                     /gene="VP3_old"
                      /note="capsid protein"
      CDS             2389..3315
-                     /gene="VP1"
+                     /gene="VP1_old"
                      /note="capsid protein"
      CDS             1684..2424
-                     /gene="VP3_new"
+                     /gene="VP3"
                      /note="capsid protein - corrected annotation"
      CDS             2425..3315
-                     /gene="VP1_new"
+                     /gene="VP1"
                      /note="capsid protein - corrected annotation"
      CDS             3316..3756
                      /gene="2A"
