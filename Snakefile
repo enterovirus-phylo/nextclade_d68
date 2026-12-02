@@ -5,7 +5,7 @@ os.environ["MPLBACKEND"] = "Agg"
 # Set the parameters
 REFERENCE_ACCESSION =   "AY426531"
 TAXON_ID =              42789
-GENES =                 ["VP4", "VP2", "VP3", "VP1", "2A", "2B", "2C", "3A", "3B", "3C", "3D"]
+GENES =                 ["VP4", "VP2", "VP3", "VP1", "2A", "2B", "2C", "3A", "3B", "3C", "3D", "VP1_old", "VP3_old"]
 ALLOWED_DIVERGENCE =    "640" # TODO: lower this threshold to exclude outliers
 MIN_DATE =              "1990-01-01"
 MIN_LENGTH =            "6000" # is 6000 for whole genome build on Nextstrain
@@ -510,11 +510,12 @@ rule epitopes:
         node_data = "results/epitopes.json"
     params:
         translation = "results/translations/cds_VP1.ancestral.fasta",
-        # Original VP1-relative epitope positions (amino acids)
+        # VP1-relative epitope positions (amino acids), new VP1 annotation (starts at nt 2425);
+        # old annotation (VP1_old, starts at nt 2389) positions are +12
         epitopes = {
-            'BC': [90, 92, 95, 97, 98, 103], 
-            'DE': [140, 141, 142, 143, 144, 145, 146, 147, 148],
-            'CTERM': [280, 283, 284, 288, 290, 297, 299, 301, 304, 305, 306, 308]
+            'BC': [78, 80, 83, 85, 86, 91],
+            'DE': [128, 129, 130, 131, 132, 133, 134, 135, 136],
+            'CTERM': [268, 271, 272, 276, 278, 285, 287, 289, 292, 293, 294, 296]
         },
         min_count = 4,  # Minimum count to keep a specific epitope sequence
     run:

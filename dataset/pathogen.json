@@ -35,13 +35,7 @@
     "web": "3.0.0"
   },
   "mutLabels": {
-    "aaMutLabelMap": {
-      "VP1:6G": [
-        "B3"
-      ]
-    },
     "nucMutLabelMap": {
-
     }
   },
   "meta": { 
@@ -86,6 +80,8 @@
     "VP2",
     "VP3",
     "VP1",
+    "VP3_old",
+    "VP1_old",
     "2A",
     "2B",
     "2C",
