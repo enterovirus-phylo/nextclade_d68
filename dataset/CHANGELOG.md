@@ -1,5 +1,6 @@
 ## Unreleased
 - move clade `C` further down to match the Nextstrain VP1 tree clade annotation
+- Fix annotation: VP1 start is shifted by 12 residues to resolve an annotation issue in Fermon
 
 ## 2026-11-10T06:33:44Z
 
